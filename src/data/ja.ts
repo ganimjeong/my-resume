@@ -76,7 +76,7 @@ export const jaData: ResumeData = {
     title: '経歴 / 活動経験',
     items: [
       {
-        position: 'マーケティング戦略チーム チーム長 · AI/自動化開発',
+        position: '開発・マーケティング戦略チーム長 · AI/自動化開発',
         company: 'ウェイクリップカンパニー (ショートファレンス)',
         period: '2026.04 - ',
         description: [
@@ -84,7 +84,6 @@ export const jaData: ResumeData = {
           'サブスク型リール分析SaaS「ショートマインド」の企画・開発・運営 (カカオ OAuth2/OIDC ログイン、PG決済、GA・PostHog)',
           'ショート/ロング動画の企画・制作・アップロードまで全自動化するパイプラインを構築 (HyperFrames · Remotion)',
           'STT AIプラットフォーム「リール台本抽出ツール」の企画・開発 (Apify · Whisper · Deepgram 活用)',
-          '外部開発会社ノバリンクとの協業を推進',
           'マーケティングキャンペーン企画および映像コンテンツ制作を並行',
         ],
       },
@@ -123,9 +122,9 @@ export const jaData: ResumeData = {
         ],
       },
       {
-        position: 'エンジニアインターン',
+        position: 'エンジニア リードインターン',
         company: 'CAL株式会社',
-        period: '2024.06 - 2024.07 (1ヶ月) | 日本 大阪',
+        period: '2024.07 - 2024.08 (1ヶ月) | 日本 大阪',
         description: [
           'エンジニア職務遂行及び毎日業務日報作成（日本語勤務環境）',
           'インターン対象コーディングメンタリング実施（Python、SQL、AI基礎教育）',
@@ -196,7 +195,7 @@ export const jaData: ResumeData = {
     title: '🏆 受賞経歴',
     items: [
       { award: '優秀賞', description: '2026 ソフトバンク ハッカソン (Pawploy)' },
-      { award: '最優秀賞', description: '2024 海外就職インターンシップ成果報告会' },
+      { award: '優秀賞', description: '2025 海外就職インターンシップ成果報告会（最優秀インターン）' },
       { award: '模範賞', description: '全南大学校 (卒業生中自己啓発記録簿1位)' },
       { award: '大賞', description: '2022 学生創業カンファレンス釜山未来企業家賞' },
       { award: '銀賞', description: 'AI Cloud 競技大会' },

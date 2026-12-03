@@ -362,16 +362,16 @@ const koProjects: ShowcaseProject[] = [
     role: '설계 · 오픈소스 메인테이너',
     summary: [
       '하네스(harness)는 AI 코딩 에이전트가 새 프로젝트에서도 헤매지 않도록, 규칙·자동화 스크립트·에이전트 설정을 미리 갖춰 둔 템플릿 저장소입니다. Claude Code용(Harness-for-claude)과 Codex 등 범용(Harness-for-codex) 두 가지로 만들었습니다.',
-      '개인 오픈소스로서는 이례적으로 두 저장소 합산 81개의 스타와 28개의 포크를 받으며, 에이전트 기반 개발 워크플로의 참고 구현으로 자리잡았습니다.',
+      '개인 오픈소스로서는 이례적으로 두 저장소 합산 83개의 스타와 28개의 포크를 받으며, 에이전트 기반 개발 워크플로의 참고 구현으로 자리잡았습니다.',
     ],
     stats: [
-      { value: '81', label: '합산 GitHub 스타', icon: 'star' },
+      { value: '83', label: '합산 GitHub 스타', icon: 'star' },
       { value: '28', label: '합산 포크', icon: 'fork' },
       { value: '2', label: '오픈소스 저장소' },
     ],
     features: [
       { title: 'Harness-for-claude', desc: 'Claude Code에 특화 — 세션 컨텍스트 로더, 검증 훅, 강화된 권한 모델. ★32 · ⑂12' },
-      { title: 'Harness-for-codex', desc: 'AGENTS.md 규격으로 Codex·Cursor·Aider까지 폭넓게 호환. ★49 · ⑂16' },
+      { title: 'Harness-for-codex', desc: 'AGENTS.md 규격으로 Codex·Cursor·Aider까지 폭넓게 호환. ★51 · ⑂16' },
       { title: '언어 무관 자동화', desc: 'Node·Python·Rust 스택을 자동 감지하는 bootstrap·check·test 스크립트를 공통 제공합니다.' },
     ],
     techStack: ['Shell', 'GitHub Actions', 'Claude Code', 'OpenAI Codex', 'AGENTS.md', 'Docker'],
@@ -567,16 +567,16 @@ const enProjects: ShowcaseProject[] = [
     role: 'Design · Open-source Maintainer',
     summary: [
       'A "harness" is a template repo that ships conventions, automation scripts, and agent configuration up front so AI coding agents work predictably in any new project. I built two: one for Claude Code (Harness-for-claude) and a general-purpose one (Harness-for-codex) for Codex and others.',
-      'Unusual for personal open source, the two repos together earned 81 stars and 28 forks, becoming reference implementations for agent-driven development workflows.',
+      'Unusual for personal open source, the two repos together earned 83 stars and 28 forks, becoming reference implementations for agent-driven development workflows.',
     ],
     stats: [
-      { value: '81', label: 'Combined GitHub stars', icon: 'star' },
+      { value: '83', label: 'Combined GitHub stars', icon: 'star' },
       { value: '28', label: 'Combined forks', icon: 'fork' },
       { value: '2', label: 'Open-source repos' },
     ],
     features: [
       { title: 'Harness-for-claude', desc: 'Tailored for Claude Code — session context loader, verification hooks, hardened permissions. ★32 · ⑂12' },
-      { title: 'Harness-for-codex', desc: 'AGENTS.md spec for broad compatibility across Codex, Cursor, and Aider. ★49 · ⑂16' },
+      { title: 'Harness-for-codex', desc: 'AGENTS.md spec for broad compatibility across Codex, Cursor, and Aider. ★51 · ⑂16' },
       { title: 'Language-agnostic Automation', desc: 'Shared bootstrap / check / test scripts that auto-detect Node, Python, and Rust stacks.' },
     ],
     techStack: ['Shell', 'GitHub Actions', 'Claude Code', 'OpenAI Codex', 'AGENTS.md', 'Docker'],
@@ -772,16 +772,16 @@ const jaProjects: ShowcaseProject[] = [
     role: '設計 · OSSメンテナー',
     summary: [
       'ハーネス（harness）は、AIコーディングエージェントが新しいプロジェクトでも迷わないよう、規約・自動化スクリプト・エージェント設定をあらかじめ備えたテンプレートリポジトリです。Claude Code用（Harness-for-claude）と、Codexなど汎用（Harness-for-codex）の2つを作りました。',
-      '個人のOSSとしては異例の、2リポジトリ合算で81スター・28フォークを獲得し、エージェント駆動の開発ワークフローの参考実装として定着しました。',
+      '個人のOSSとしては異例の、2リポジトリ合算で83スター・28フォークを獲得し、エージェント駆動の開発ワークフローの参考実装として定着しました。',
     ],
     stats: [
-      { value: '81', label: '合算GitHubスター', icon: 'star' },
+      { value: '83', label: '合算GitHubスター', icon: 'star' },
       { value: '28', label: '合算フォーク', icon: 'fork' },
       { value: '2', label: 'OSSリポジトリ' },
     ],
     features: [
       { title: 'Harness-for-claude', desc: 'Claude Codeに特化 — セッションコンテキストローダー、検証フック、強化された権限モデル。★32 · ⑂12' },
-      { title: 'Harness-for-codex', desc: 'AGENTS.md規格でCodex・Cursor・Aiderまで幅広く互換。★49 · ⑂16' },
+      { title: 'Harness-for-codex', desc: 'AGENTS.md規格でCodex・Cursor・Aiderまで幅広く互換。★51 · ⑂16' },
       { title: '言語非依存の自動化', desc: 'Node・Python・Rustスタックを自動検出する bootstrap・check・test スクリプトを共通提供します。' },
     ],
     techStack: ['Shell', 'GitHub Actions', 'Claude Code', 'OpenAI Codex', 'AGENTS.md', 'Docker'],

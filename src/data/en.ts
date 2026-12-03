@@ -76,7 +76,7 @@ export const enData: ResumeData = {
     title: 'Experience & Activities',
     items: [
       {
-        position: 'Team Lead, Marketing Strategy · AI/Automation Developer',
+        position: 'Team Lead, Development & Marketing Strategy · AI/Automation Developer',
         company: 'Wayclip Company (Shortference)',
         period: '2026.04 - ',
         description: [
@@ -84,7 +84,6 @@ export const enData: ResumeData = {
           'Planned, built, and operate "Shortmind", a subscription SaaS for Reels analysis (Kakao OAuth2/OIDC login, PG payments, GA · PostHog)',
           'Built an end-to-end pipeline automating short- and long-form video planning, production, and upload (HyperFrames · Remotion)',
           'Planned and developed STT AI platform "Reels Transcript Extractor" (Apify · Whisper · Deepgram)',
-          'Collaborated with external development studio Novalink',
           'Led marketing campaign planning and video content production alongside development work',
         ],
       },
@@ -123,9 +122,9 @@ export const enData: ResumeData = {
         ],
       },
       {
-        position: 'Engineer Intern',
+        position: 'Lead Engineer Intern',
         company: 'CAL Co., Ltd.',
-        period: '2024.06 - 2024.07 (1 month) | Osaka, Japan',
+        period: '2024.07 - 2024.08 (1 month) | Osaka, Japan',
         description: [
           'Performed engineering duties and submitted daily work reports in Japanese-only environment',
           'Conducted coding mentorship for interns (Python, SQL, AI fundamentals)',
@@ -196,7 +195,7 @@ export const enData: ResumeData = {
     title: '🏆 Awards & Honors',
     items: [
       { award: 'Excellence Award', description: '2026 SoftBank Hackathon (Pawploy)' },
-      { award: 'Grand Prize', description: '2024 Overseas Employment Internship Performance Report' },
+      { award: 'Excellence Award', description: '2025 Overseas Employment Internship Performance Report (Best Intern)' },
       { award: 'Excellence Award', description: 'Chonnam National University (1st place in Self-Development Portfolio among graduates)' },
       { award: 'Grand Prize', description: '2022 Student Start-up Conference Busan Future Entrepreneur Award' },
       { award: 'Silver Prize', description: 'AI Cloud Competition' },

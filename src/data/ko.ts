@@ -75,7 +75,7 @@ export const koData: ResumeData = {
     title: '경력 / 경험',
     items: [
       {
-        position: '마케팅전략팀 팀장 · AI/자동화 개발',
+        position: '개발·마케팅전략 팀장 · AI/자동화 개발',
         company: '웨이클립 컴퍼니 (숏퍼런스)',
         period: '2026.04 - ',
         description: [
@@ -83,7 +83,6 @@ export const koData: ResumeData = {
           "구독형 릴스 분석 SaaS '숏마인드' 기획·개발·운영 (카카오 OAuth2/OIDC 로그인, PG 결제, GA·PostHog)",
           '숏폼/롱폼 영상 기획·제작·업로드 전수 자동화 파이프라인 구축 (HyperFrames · Remotion)',
           "STT AI 플랫폼 '릴스대본추출기' 기획·개발 (Apify · Whisper · Deepgram 활용)",
-          '외부 개발사 노바링크와 협업 진행',
           '마케팅 캠페인 기획 및 영상 콘텐츠 제작 병행',
         ],
       },
@@ -122,9 +121,9 @@ export const koData: ResumeData = {
         ],
       },
       {
-        position: '엔지니어 인턴',
+        position: '엔지니어 리드 인턴',
         company: 'CAL株式会社 (CAL Co., Ltd.)',
-        period: '2024.06 - 2024.07 (1개월) | 일본 오사카',
+        period: '2024.07 - 2024.08 (1개월) | 일본 오사카',
         description: [
           '엔지니어 직무 수행 및 매일 업무일보 작성 (일본어 근무환경)',
           '인턴 대상 코딩 멘토링 진행 (Python, SQL, AI 기초교육)',
@@ -141,7 +140,7 @@ export const koData: ResumeData = {
           'OCR 기반 계좌이체 자동연동 기술 개발',
           '이미지 처리 및 자연어 처리(NLP) 기술 연구 및 AI스터디',
           '일본 릿슈메이칸 대학 연구소와 협업 및 학생 통역',
-          '시마우라공업대학 gPBL 프로그램 및 일본 대학 교류 행사 진행',
+          '시바우라공업대학 gPBL 프로그램 및 일본 대학 교류 행사 진행',
           '대통령과학장학생 선발, 대통령 상과 메달 수여',
         ],
       },
@@ -195,7 +194,7 @@ export const koData: ResumeData = {
     title: '🏆 수상 경력',
     items: [
       { award: '우수상', description: '2026 소프트뱅크 해커톤 (Pawploy)' },
-      { award: '최우수상', description: '2024 해외취업 인턴십 성과보고회' },
+      { award: '우수상', description: '2025 해외취업 인턴십 성과보고회 (최우수 인턴)' },
       { award: '모범상', description: '전남대학교 (졸업생 중 자기계발기록부 1등)' },
       { award: '대상', description: '2022 학생 창업컨퍼런스 부산 미래기업가상' },
       { award: '은상', description: 'AI Cloud 경진대회' },
